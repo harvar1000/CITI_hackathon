@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3 - JavaScript Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Interactive JavaScript Playground</h1>
+
+    <!-- Task 1: Emotion-Based Smiley -->
+    <section id="task1">
+        <h2>😊 Emotion-Based Smiley 😊</h2>
+        <input type="text" id="emotionInput" placeholder="Enter an emotion (happy, sad, angry, surprised)">
+        <button onclick="updateSmiley()">Show Emotion</button>
+        <div id="smiley">🙂</div>
+    </section>
+
+    <!-- Task 2: Canvas Drawing -->
+    <section id="task2">
+        <h2>🎨 Canvas Drawing 🎨</h2>
+        <label>Pick a Color: <input type="color" id="colorPicker"></label>
+        <canvas id="drawingCanvas"></canvas>
+    </section>
+
+    <!-- Task 3: Two-Player Bingo -->
+    <section id="task3">
+        <h2>🎲 Two-Player Bingo 🎲</h2>
+        <button class="start-btn" onclick="startBingo()">Start</button>
+        <button class="reset-btn" onclick="resetBingo()">Reset</button>
+        <input type="number" id="bingoNumber" min="1" max="25" placeholder="Enter a number">
+        <button class="mark-btn" onclick="markBingo()">Mark</button>
+        <div id="bingoBoards"></div>
+        <p id="winnerMessage"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+section {
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    max-width: 600px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Smiley Section */
+#smiley {
+    font-size: 70px;
+    margin-top: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.start-btn { background: #28a745; color: white; }
+.reset-btn { background: #dc3545; color: white; }
+.mark-btn { background: #007bff; color: white; }
+
+/* Input Fields */
+input {
+    padding: 10px;
+    font-size: 1rem;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Canvas Styling */
+canvas {
+    border: 3px solid white;
+    display: block;
+    margin: auto;
+    background: #fff;
+}
+
+/* Bingo Board */
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+td {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    border: 2px solid white;
+    font-size: 22px;
+    font-weight: bold;
+    background: #ffc107;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+td:hover {
+    background: #ffeb3b;
+}
+
+.marked {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Winner Message */
+#winnerMessage {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 10px;
+    color: yellow;
+    text-shadow: 2px 2px 5px black;
+}
